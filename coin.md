@@ -1,4 +1,4 @@
-<dict>
+`<dict>
 <key>kind</key>
 <string>software-package</string>
 <key>url</key>
@@ -16,3 +16,4 @@
 <key>url</key>
 <string>http://10.1.222.60:8080/putao/image.512x512.png</string>
 </dict>
+`
